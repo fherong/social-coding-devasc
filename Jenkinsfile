@@ -27,7 +27,7 @@ pipeline {
 
         stage('Run API Tests') {
             steps {
-                sh 'pytest -v'
+                sh 'python3 -m pytest -v'
             }
         }
 
