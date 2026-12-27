@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        WEBEX_TOKEN   = credentials('webex-token')
+        WEBEX_TOKEN   = credentials('webex-bot-token')
         WEBEX_ROOM_ID = credentials('webex-room-id')
         NETCONF_CREDS = credentials('netconf-creds')
         NETCONF_MOCK  = 'true'
