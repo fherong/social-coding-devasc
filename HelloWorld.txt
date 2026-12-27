@@ -1,0 +1,3 @@
+hello there friends! Welcome to our new devasc program.
+
+This will show how a social coding app can integrate a bot into webex to notify team that a push has been commited to github :)
